@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مركز المهدي للنظارات</title>
+    <style>
+        /* تنسيقات عامة للموقع */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+
+        /* تنسيق شريط التنقل */
+        header {
+            background-color: #1a365d; /* لون أزرق داكن فخم */
+            color: #ffffff;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        header .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        header nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+            font-size: 16px;
+        }
+
+        header nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* تنسيق القسم الرئيسي */
+        .hero {
+            background-color: #2b6cb0;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            margin: 0 0 10px 0;
+            font-size: 3rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin: 0;
+        }
+
+        /* تنسيق قسم المنتجات والأنواع */
+        .products-section {
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .products-section h2 {
+            color: #1a365d;
+            margin-bottom: 40px;
+            font-size: 2rem;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            padding: 30px;
+            width: 300px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #2b6cb0;
+            font-size: 1.5rem;
+            margin-top: 0;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* تنسيق تذييل الصفحة */
+        footer {
+            background-color: #1a365d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">مركز المهدي للنظارات</div>
+        <nav>
+            <a href="#">الرئيسية</a>
+            <a href="#">أنواع النظارات</a>
+            <a href="tel:01125725092">اتصل بنا</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>مرحباً بكم في محل نظارات المهدي</h1>
+        <p>وجهتكم الأولى لأحدث وأفضل الموديلات العالمية التي تناسب جميع الأذواق</p>
+    </section>
+
+    <section class="products-section">
+        <h2>تجدون لدينا تشكيلة واسعة من الأنواع</h2>
+        <div class="container">
+            
+            <div class="card">
+                <h3>نظارات نظر (طبية)</h3>
+                <p>نوفر لكم تشكيلة واسعة جداً من نظارات النظر الطبية بأحدث العدسات والإطارات المريحة والخفيفة، لضمان رؤية ممتازة ومظهر أنيق.</p>
+            </div>
+
+            <div class="card">
+                <h3>نظارات شمسية</h3>
+                <p>احمِ عينيك بأناقة مع مجموعتنا الكبيرة من النظارات الشمسية من أشهر الماركات العالمية، وبأشكال تناسب مختلف الأذواق وتوفر حماية كاملة.</p>
+            </div>
+
+            <div class="card">
+                <h3>أنواع كثيرة ومتنوعة</h3>
+                <p>لدينا أيضاً نظارات القراءة، النظارات الرياضية، ونظارات الحماية من شاشات الأجهزة الإلكترونية. خياراتنا لا حصر لها لتلبية كافة احتياجاتكم.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 مركز المهدي للنظارات. جميع الحقوق محفوظة.</p>
+    </footer>
+
+</body>
+</html>
